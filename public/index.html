@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Treasure Hunt Login</title>
+
+    <!-- Cache-busting added (?v=4 forces browser to load new CSS) -->
+    <link rel="stylesheet" href="css/style.css?v=4">
+
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    <script src="js/firebase.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+</head>
+<body class="center-box">
+
+<div class="card">
+    <h1>Treasure Hunt</h1>
+    <p>Select your team to begin</p>
+
+    <select id="teamSelect">
+        <option value="">-- Select Team --</option>
+        <option>Team1</option><option>Team2</option><option>Team3</option>
+        <option>Team4</option><option>Team5</option><option>Team6</option>
+        <option>Team7</option><option>Team8</option><option>Team9</option>
+        <option>Team10</option><option>Team11</option><option>Team12</option>
+    </select>
+
+    <button class="login-btn" onclick="login()">Start Game</button>
+
+    <div class="form-footer">
+        <a href="#" class="forgot-link">Need Help? Contact Admin</a>
+    </div>
+</div>
+
+<script>
+function login() {
+    let team = document.getElementById("teamSelect").value;
+    if (!team) return alert("Please select team");
+
+    firebase.auth().signInAnonymously().then(() => {
+        localStorage.setItem("team", team);
+        window.location.href = "game.html";
+    });
+}
+</script>
+
+</body>
+</html>

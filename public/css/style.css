@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(135deg, #001f3f, #005f7f, #008fb3);
+    background-size: 300% 300%;
+    animation: bg 12s infinite;
+    color: white;
+}
+@keyframes bg {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+.center-box {
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+}
+.card {
+    background: rgba(255,255,255,0.12);
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 18px rgba(0,0,0,0.4);
+    text-align: center;
+}
+.card input, .card select {
+    width: 100%; padding: 12px; margin-top: 12px;
+    border: none; border-radius: 8px;
+}
+button {
+    width: 100%; padding: 12px; margin-top: 15px;
+    border: none; border-radius: 8px;
+    background: #00d4ff;
+    color: #003246; font-size: 16px; font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {background: #04bde3;}
+.topbar {
+    display: flex; justify-content: space-between;
+    padding: 15px 25px;
+    font-size: 20px; font-weight: bold;
+}
+.card {
+    width: 90%;          /* Instead of fixed 350px */
+    max-width: 400px;    /* Optional for tablets/desktops */
+    padding: 20px;
+    margin: auto;
+}
+
+input, select, button {
+    width: 100%;         /* fills container */
+    box-sizing: border-box;
+}
+body {
+    font-size: 16px;     /* base font for mobile */
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 20px; }
+    h2 { font-size: 18px; }
+    .topbar { font-size: 16px; }
+}
+input, select, button {
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+button { 
+    margin-top: 12px;
+}
+input, select, button {
+    font-size: 16px; /* iOS zoom triggers if <16px */
+}
+.center-box {
+    padding: 20px; /* avoid full height stretching on small phones */
+    height: auto;
+}

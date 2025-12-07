@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Congratulations!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #2b1055, #7597de);
+            font-family: "Poppins", sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 520px;
+            margin: auto;
+            padding: 40px 18px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 6vw, 40px);
+            margin-top: 20px;
+            text-shadow: 0 0 10px rgba(255,255,255,0.7);
+        }
+
+        .trophy {
+            font-size: clamp(60px, 16vw, 90px);
+            margin: 20px 0;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        @keyframes glow {
+            0% { text-shadow: 0 0 12px gold; }
+            100% { text-shadow: 0 0 25px orange; }
+        }
+
+        p {
+            font-size: clamp(16px, 5vw, 20px);
+            margin-top: 18px;
+            line-height: 1.5;
+            padding: 0 6px;
+        }
+
+        .team {
+            margin-top: 12px;
+            font-size: clamp(20px, 5.5vw, 26px);
+            font-weight: bold;
+            color: #ffe285;
+        }
+
+        .btn {
+            margin-top: 38px;
+            display: inline-block;
+            padding: 14px 32px;
+            background: #ffcf4d;
+            color: #2b1055;
+            font-weight: bold;
+            font-size: clamp(18px, 4.8vw, 22px);
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.25s;
+            width: 100%;
+            max-width: 310px;
+        }
+
+        .btn:active {
+            transform: scale(0.97);
+        }
+
+        .btn:hover {
+            background: #ffb300;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="trophy">🏆</div>
+        <h1>Congratulations!</h1>
+        <p>You have completed the Treasure Hunt!</p>
+
+        <p>You solved all clues, scanned all QR codes, and reached the final destination.</p>
+    </div>
+</body>
+</html>

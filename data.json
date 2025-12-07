@@ -1,0 +1,51 @@
+{
+  "teams": {
+    "Team1": { "currentLevel": 1 },
+    "Team2": { "currentLevel": 1 },
+    "Team3": { "currentLevel": 1 },
+    "Team4": { "currentLevel": 1 },
+    "Team5": { "currentLevel": 1 },
+    "Team6": { "currentLevel": 1 },
+    "Team7": { "currentLevel": 1 },
+    "Team8": { "currentLevel": 1 },
+    "Team9": { "currentLevel": 1 },
+    "Team10": { "currentLevel": 1 },
+    "Team11": { "currentLevel": 1 },
+    "Team12": { "currentLevel": 1 }
+  },
+
+  "questions": {
+    "1": {
+      "question": "I speak without a voice and hear without ears.Thousand visit me, yet i never leave my place. What am I?",
+      "answer": "Library"
+    },
+    "2": {
+      "question": "Decision are born in here, but no book are written?",
+      "answer": "Principle room"
+    },
+    "3": {
+      "question": "People come here to lose something but feel like they gained everythink?",
+      "answer": "Gym"
+    },
+    "4": {
+      "question": "A place full of movement, yet everything stands still. What am I?",
+      "answer": "Parking"
+    },
+    "5": {
+      "question": "This place smell like stories and spices at the same time?",
+      "answer": "Cafe"
+    },
+    "6": {
+      "question": "Find the room that control the ground without stepping on it?",
+      "answer": "PT room"
+    },
+    "7": {
+      "question": "This room have many brains, but none of the breath?",
+      "answer": "Computer Lab"
+    },
+    "8": {
+      "question": "Find the only 'cafe' in college where no one eats?",
+      "answer": "Internet Cafe"
+    }
+  }
+}

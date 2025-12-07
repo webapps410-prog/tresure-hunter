@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Treasure Hunt Game</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    <script src="js/firebase.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <script src="https://unpkg.com/html5-qrcode/minified/html5-qrcode.min.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+    <p id="teamName"></p>
+    <p id="levelDisplay"></p>
+</div>
+
+<!-- CENTER BOX ADDED -->
+<div class="center-box">
+    <div class="card" id="gameBox">
+        <h2 id="clueText">Loading clue...</h2>
+
+        <input type="text" id="answerInput" placeholder="Enter your answer">
+        <button onclick="checkAnswer()">Submit</button>
+
+        <!-- MESSAGE CLASS ADDED -->
+        <p id="message" class="message"></p>
+
+        <button id="scanBtn" style="display:none;" onclick="goScan()">Scan QR to Continue</button>
+    </div>
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
